@@ -1,6 +1,6 @@
 cask "beady" do
-  version "0.9.5"
-  sha256 "ae8a448c9a8cd1af81a5b297ea254e958a8ead6d797f197b5e555bc92c1f0fe2"
+  version "0.9.6"
+  sha256 "7dd1ed60d8e8e9b7ac32de74ba9f3ebaad283b538c20cf96ebe28cd397c432c9"
 
   url "https://github.com/dvhthomas/beady/releases/download/v#{version}/Beady-#{version}.zip"
   name "Beady"
